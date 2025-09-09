@@ -1,0 +1,29 @@
+# 🧑‍💻 Taxonomía de Generaciones
+
+Este proyecto permite crear un objeto **Persona** y determinar a qué generación pertenece, si es mayor de edad y ver todos sus datos.
+
+## 🚀 Tecnologías utilizadas
+- HTML5
+- CSS3 (Bootstrap 5)
+- JavaScript (Clases y DOM)
+
+## 📌 Funcionalidades
+- Crear un **objeto Persona** con las propiedades:
+  - Nombre
+  - Edad
+  - DNI
+  - Sexo
+  - Peso
+  - Altura
+  - Año de nacimiento
+- **Mostrar Generación** → Determina a qué generación pertenece y su rasgo característico.
+- **Es Mayor de Edad** → Indica si la persona es mayor de edad.
+- **Mostrar Datos** → Devuelve todos los datos ingresados.
+
+## 🛠️ Cómo usarlo
+1. Completa el formulario con los datos de la persona.
+2. Presiona **"Crear Persona"**.
+3. Usa los botones para:
+   - Ver generación.
+   - Saber si es mayor de edad.
+   - Mostrar todos los datos.
